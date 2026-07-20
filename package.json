@@ -1,0 +1,22 @@
+{
+  "name": "com.sst-systems.configprovider",
+  "version": "1.0.0",
+  "displayName": "ConfigProvider",
+  "description": "Type-safe access to ScriptableObject configs. A ConfigCollection asset gathers all Config assets (auto-collected in the editor); ConfigProvider loads it on Initialize() and serves configs by type via Get<T>().",
+  "unity": "2021.3",
+  "author": {
+    "name": "SST Systems",
+    "email": "egor.schesterikov@mail.ru",
+    "url": "https://github.com/SST-Systems"
+  },
+  "keywords": [
+    "config",
+    "scriptableobject",
+    "provider",
+    "resources"
+  ],
+  "documentationUrl": "https://github.com/SST-Systems/ConfigProvider/blob/main/README.md",
+  "changelogUrl": "https://github.com/SST-Systems/ConfigProvider/releases",
+  "licensesUrl": "https://github.com/SST-Systems/ConfigProvider/blob/main/LICENSE.md",
+  "dependencies": {}
+}
